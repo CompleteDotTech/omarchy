@@ -1,3 +1,5 @@
+![Icon of a tiled desktop with three window panes in thick royal blue outlines and a small gold block in the tall left pane](docs/images/banner.png)
+
 # Omarchy
 
 Omarchy is a beautiful, fun & agentic Linux distribution by DHH.
