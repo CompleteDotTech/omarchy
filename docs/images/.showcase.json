@@ -1,0 +1,68 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "78ae01db41541eedb45cbe954139b366ef818d41408750b4684344803d4eae86",
+ "inputs": {
+  "description": "Beautiful, Modern & Opinionated Linux",
+  "icon_sha256": "1fd30acb1f57e4ca44e383f842bfb4ef1894e039d13546344f818e502e856ad2",
+  "language": null,
+  "license": "MIT",
+  "override_sha256": null,
+  "owner": "CompleteDotTech",
+  "repo": "omarchy",
+  "topics": [],
+  "type": "fork",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 113435,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      78.8,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Linux"
+    },
+    {
+     "box": [
+      610.8,
+      243.0,
+      134.2,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Public repo"
+    },
+    {
+     "box": [
+      757.0,
+      243.0,
+      104.7,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "README"
+    }
+   ],
+   "fingerprint": "78ae01db41541eedb45cbe954139b366ef818d41408750b4684344803d4eae86",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1475242479,
+   "scale": 2,
+   "sha256": "6d53e5f1f56bf2c3491473c233d7b34defbdd4f9c3505ecc7d95f27bfa98fd59"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
