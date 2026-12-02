@@ -1,3 +1,12 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="omarchy by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+> [!NOTE]
+> **Fork of [omacom/omarchy](https://github.com/omacom/omarchy)**, kept by CompleteTech LLC. The upstream README follows unchanged; the upstream license applies.
+
 ![Icon of a tiled desktop with three window panes in thick royal blue outlines and a small gold block in the tall left pane](docs/images/banner.png)
 
 # Omarchy
@@ -77,3 +86,21 @@ The manual lives in [`manual/`](manual/), which is its authoritative source.
 ## License
 
 Omarchy is released under the [MIT License](https://opensource.org/licenses/MIT).
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
